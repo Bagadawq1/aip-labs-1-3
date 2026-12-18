@@ -1,0 +1,10 @@
+Коммиты на GitHub с исходниками лабораторных работ
+
+ЛР 1. EnvironmentTest
+https://github.com/Bagadawq1/aip-labs-1-3/commit/6efb6bde305cd4beb6aaeb874857e5999276b314
+
+ЛР 2. BasicUT
+https://github.com/Bagadawq1/aip-labs-1-3/commit/db24388ce0084bc3bc8502895ea206da47184a95
+
+ЛР 3. Benchmark
+https://github.com/Bagadawq1/aip-labs-1-3/commit/25282ca796e28dcd621ab3ad7d1d27f7aa4f2429

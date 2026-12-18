@@ -1,0 +1,24 @@
+$ cmake --build build/Debug --parallel 3
+[  6%] Building CXX object EnvironmentTest/CMakeFiles/EnvironmentTest.dir/src/main.cpp.o
+[ 13%] Building CXX object Benchmark/CMakeFiles/Benchmark.dir/src/main.cpp.o
+[ 20%] Building CXX object BasicUT/CMakeFiles/Converters.dir/src/Converter.cpp.o
+[ 26%] Building CXX object BasicUT/CMakeFiles/Converters.dir/src/MassConverter.cpp.o
+[ 33%] Linking CXX executable EnvironmentTest
+[ 33%] Built target EnvironmentTest
+[ 40%] Building CXX object Benchmark/CMakeFiles/BenchmarkUTRunner.dir/tests/testMain.cpp.o
+[ 46%] Building CXX object Benchmark/CMakeFiles/Benchmark.dir/src/Timer.cpp.o
+[ 53%] Linking CXX static library libConverters.a
+[ 53%] Built target Converters
+[ 60%] Building CXX object BasicUT/CMakeFiles/BasicUT.dir/src/main.cpp.o
+[ 66%] Linking CXX executable Benchmark
+[ 66%] Built target Benchmark
+[ 73%] Building CXX object BasicUT/CMakeFiles/BasicUTRunner.dir/tests/testMain.cpp.o
+[ 80%] Linking CXX executable BasicUT
+[ 80%] Built target BasicUT
+[ 86%] Building CXX object Benchmark/CMakeFiles/BenchmarkUTRunner.dir/src/Timer.cpp.o
+[ 93%] Linking CXX executable BasicUTRunner
+[ 93%] Built target BasicUTRunner
+[100%] Linking CXX executable BenchmarkUTRunner
+[100%] Built target BenchmarkUTRunner
+
+Exit code: 0

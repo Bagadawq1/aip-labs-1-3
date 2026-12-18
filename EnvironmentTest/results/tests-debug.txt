@@ -1,0 +1,8 @@
+$ ./build/Debug/EnvironmentTest/EnvironmentTest
+EnvironmentTest OK
+Compiler: GCC 14.2.0
+__cplusplus: 201703
+Build: Debug
+Pointer size: 64 bits
+
+Exit code: 0

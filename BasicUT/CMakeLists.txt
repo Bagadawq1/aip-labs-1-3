@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.10)
+project(BasicUT LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+add_library(Converters STATIC src/Converter.cpp src/MassConverter.cpp)
+target_include_directories(Converters PUBLIC src)
+add_executable(BasicUT src/main.cpp)
+target_link_libraries(BasicUT PRIVATE Converters)
+
+include(CTest)
+add_executable(BasicUTRunner tests/testMain.cpp)
+target_link_libraries(BasicUTRunner PRIVATE Converters)
+add_test(NAME BasicUTRunner COMMAND BasicUTRunner)

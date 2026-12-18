@@ -1,0 +1,20 @@
+Running 3 tests...
+--------------------------------
+Test Test1 (size: 1000, minVal: 0, maxVal: 1000)
+--------------------------------
+Duration: 5340 microseconds
+Duration: 152 microseconds
+[PASS] Test Test1 (size: 1000, minVal: 0, maxVal: 1000)
+--------------------------------
+Test Test2 (size: 5000, minVal: 0, maxVal: 1000)
+--------------------------------
+Duration: 137887 microseconds
+Duration: 1131 microseconds
+[PASS] Test Test2 (size: 5000, minVal: 0, maxVal: 1000)
+--------------------------------
+Test Test3 (size: 100, minVal: 10'000'000, maxVal: 100'000'000)
+--------------------------------
+Duration: 104 microseconds
+Duration: 10 microseconds
+[PASS] Test Test3 (size: 100, minVal: 10'000'000, maxVal: 100'000'000)
+Results: 3 passed, 0 failed

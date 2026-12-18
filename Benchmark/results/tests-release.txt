@@ -1,0 +1,86 @@
+$ ./build/Release/Benchmark/BenchmarkUTRunner
+Running 9 tests...
+--------------------------------
+Test Empty
+--------------------------------
+BubbleSortClassic: 0.23 microseconds
+BubbleSortOptimized: 0.06 microseconds
+InsertionSort: 0.05 microseconds
+SelectionSort: 0.04 microseconds
+std::sort: 0.18 microseconds
+[PASS] Test Empty
+--------------------------------
+Test Single
+--------------------------------
+BubbleSortClassic: 0.06 microseconds
+BubbleSortOptimized: 0.06 microseconds
+InsertionSort: 0.04 microseconds
+SelectionSort: 0.03 microseconds
+std::sort: 0.22 microseconds
+[PASS] Test Single
+--------------------------------
+Test Two
+--------------------------------
+BubbleSortClassic: 0.05 microseconds
+BubbleSortOptimized: 0.05 microseconds
+InsertionSort: 0.04 microseconds
+SelectionSort: 0.05 microseconds
+std::sort: 0.07 microseconds
+[PASS] Test Two
+--------------------------------
+Test Duplicates
+--------------------------------
+BubbleSortClassic: 0.15 microseconds
+BubbleSortOptimized: 0.15 microseconds
+InsertionSort: 0.1 microseconds
+SelectionSort: 0.12 microseconds
+std::sort: 0.1 microseconds
+[PASS] Test Duplicates
+--------------------------------
+Test Int1000
+--------------------------------
+BubbleSortClassic: 2696.18 microseconds
+BubbleSortOptimized: 2135.13 microseconds
+InsertionSort: 2977.53 microseconds
+SelectionSort: 1618.37 microseconds
+std::sort: 30.546 microseconds
+[PASS] Test Int1000
+--------------------------------
+Test Int5000
+--------------------------------
+BubbleSortClassic: 79769.1 microseconds
+BubbleSortOptimized: 58112.5 microseconds
+InsertionSort: 52146.1 microseconds
+SelectionSort: 6284.92 microseconds
+std::sort: 173.524 microseconds
+[PASS] Test Int5000
+--------------------------------
+Test LargeValues
+--------------------------------
+BubbleSortClassic: 28.333 microseconds
+BubbleSortOptimized: 23.576 microseconds
+InsertionSort: 20.581 microseconds
+SelectionSort: 6.23 microseconds
+std::sort: 2.384 microseconds
+[PASS] Test LargeValues
+--------------------------------
+Test Double
+--------------------------------
+BubbleSortClassic: 605.294 microseconds
+BubbleSortOptimized: 647.738 microseconds
+InsertionSort: 499.192 microseconds
+SelectionSort: 87.493 microseconds
+std::sort: 19.88 microseconds
+[PASS] Test Double
+--------------------------------
+Test String
+--------------------------------
+BubbleSortClassic: 2030.81 microseconds
+BubbleSortOptimized: 1457.95 microseconds
+InsertionSort: 1345.84 microseconds
+SelectionSort: 452.17 microseconds
+std::sort: 73.502 microseconds
+[PASS] Test String
+Results: 9 passed, 0 failed
+
+Exit code: 0

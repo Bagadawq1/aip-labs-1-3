@@ -1,0 +1,23 @@
+Running 20 tests...
+[PASS] MillimeterToMeter
+[PASS] MillimeterToMeterZero
+[PASS] CentimeterToMeter
+[PASS] CentimeterToMeterZero
+[PASS] DecimeterToMeter
+[PASS] DecimeterToMeterZero
+[PASS] MeterToKilometer
+[PASS] MeterToKilometerZero
+[PASS] NegativeLength
+[PASS] UnsupportedLength
+[PASS] MilligramToGram
+[PASS] GramToKilogram
+[PASS] KilogramToTon
+[PASS] TonToKilogram
+[FAIL] PoundToKilogram
+[PASS] ZeroMass
+[PASS] SmallMass
+[PASS] LargeMass
+[PASS] NegativeMass
+[PASS] UnsupportedMass
+Results: 19 passed, 1 failed
+Exit: 1

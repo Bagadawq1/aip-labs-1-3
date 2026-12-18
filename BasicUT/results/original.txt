@@ -1,0 +1,5 @@
+1500 MillimeterToMeter equals 1.5
+Running 2 tests...
+[PASS] Test 1
+[PASS] Test 2
+Results: 2 passed, 0 failed

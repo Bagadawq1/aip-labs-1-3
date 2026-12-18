@@ -1,0 +1,23 @@
+$ ./build/Debug/BasicUT/BasicUT --in 1500 --ct 0
+1500 MillimeterToMeter equals 1.5
+Exit code: 0
+
+$ ./build/Debug/BasicUT/BasicUT --mode mass --in 2 --ct 4
+2 PoundToKilogram equals 0.90718474
+Exit code: 0
+
+$ ./build/Debug/BasicUT/BasicUT --mode mass --in 1.5 --ct 3
+1.5 TonToKilogram equals 1500
+Exit code: 0
+
+$ ./build/Debug/BasicUT/BasicUT --mode mass --in 0 --ct 1
+0 GramToKilogram equals 0
+Exit code: 0
+
+$ ./build/Debug/BasicUT/BasicUT --mode mass --in -1 --ct 0
+Error: Mass must be finite and non-negative
+Exit code: 1
+
+$ ./build/Debug/BasicUT/BasicUT --mode mass --in 5 --ct 99
+Error: Invalid mass conversion type
+Exit code: 1

@@ -1,0 +1,25 @@
+$ ./build/Debug/BasicUT/BasicUTRunner
+Running 20 tests...
+[PASS] MillimeterToMeter
+[PASS] MillimeterToMeterZero
+[PASS] CentimeterToMeter
+[PASS] CentimeterToMeterZero
+[PASS] DecimeterToMeter
+[PASS] DecimeterToMeterZero
+[PASS] MeterToKilometer
+[PASS] MeterToKilometerZero
+[PASS] NegativeLength
+[PASS] UnsupportedLength
+[PASS] MilligramToGram
+[PASS] GramToKilogram
+[PASS] KilogramToTon
+[PASS] TonToKilogram
+[PASS] PoundToKilogram
+[PASS] ZeroMass
+[PASS] SmallMass
+[PASS] LargeMass
+[PASS] NegativeMass
+[PASS] UnsupportedMass
+Results: 20 passed, 0 failed
+
+Exit code: 0
